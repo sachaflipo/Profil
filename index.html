@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio – Sacha FLIPO</title>
+    
+
+    <style>
+        /* BASE */
+        body {
+          margin: 0;
+          font-family: Arial, sans-serif;
+          background: #f5f5f5;
+          color: #222;
+          scroll-behavior: smooth;
+        }
+
+        /* NAVBAR */
+        .navbar {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 20px 40px;
+          background: white;
+          box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .navbar .logo {
+          font-size: 22px;
+          font-weight: bold;
+        }
+
+        .navbar ul {
+          display: flex;
+          list-style: none;
+          gap: 25px;
+        }
+
+        .navbar a {
+          text-decoration: none;
+          color: #222;
+          font-size: 15px;
+          transition: 0.3s;
+        }
+
+        .navbar a:hover {
+          color: #777;
+        }
+
+        /* HERO */
+        .hero {
+          padding: 80px 20px;
+          background: white;
+          text-align: center;
+        }
+
+        .hero-avatar {
+          width: 180px;
+          height: 180px;
+          border-radius: 50%;
+          object-fit: cover;
+          margin-bottom: 20px;
+        }
+
+        .hero h2 {
+          font-size: 32px;
+        }
+
+        .highlight {
+          color: black;
+          font-weight: bold;
+        }
+
+        .hero p {
+          color: #444;
+          margin-bottom: 20px;
+        }
+
+        .btn {
+          padding: 12px 25px;
+          background: black;
+          color: white;
+          border-radius: 8px;
+          text-decoration: none;
+          transition: 0.3s;
+        }
+
+        .btn:hover {
+          background: #333;
+        }
+
+        /* SECTIONS */
+        .section {
+          padding: 60px 40px;
+          margin: 40px auto;
+          max-width: 900px;
+          background: white;
+          border-radius: 20px;
+          box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+          text-align: center;
+        }
+
+        .section-title {
+          font-size: 28px;
+          margin-bottom: 20px;
+        }
+
+        .section-text {
+          color: #555;
+          line-height: 1.6;
+        }
+
+        /* EXPERIENCE CARDS */
+        .card {
+          background: #fafafa;
+          padding: 25px;
+          border-radius: 14px;
+          margin: 20px 0;
+          text-align: left;
+          box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+        }
+
+        /* PROJECT GRID */
+        .project-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+          gap: 20px;
+        }
+
+        .project-card {
+          background: #f7f7f7;
+          padding: 20px;
+          border-radius: 14px;
+          text-align: left;
+          box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+        }
+
+        /* SKILLS */
+        .skills-list {
+          list-style: none;
+          padding: 0;
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+          gap: 12px;
+        }
+
+        .skills-list li {
+          background: #eee;
+          padding: 12px;
+          border-radius: 8px;
+        }
+
+        /* FOOTER */
+        footer {
+          text-align: center;
+          padding: 30px;
+          margin-top: 40px;
+          color: #666;
+        }
+    </style>
+</head>
+<body>
+    <!-- SECTION HEADER -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Portfolio – Sacha FLIPO</h1>
+            <ul>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#experience">Expériences</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <img src="A_digital_photograph_features_a_young_Caucasian_ma.png" alt="Photo de Sacha" class="hero-avatar">
+            <h2>Salut, moi c’est <span class="highlight">Sacha FLIPO</span></h2>
+            <p>20 ans • Bachelor in Management – Audencia • Futur analyste en finance d’entreprise</p>
+            <a href="#contact" class="btn">Me contacter</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2 class="section-title">À propos</h2>
+        <p class="section-text">
+            Je m’appelle <strong>Sacha Flipo</strong>, j’ai 20 ans et j’étudie actuellement au
+            <strong>Bachelor in Management d’Audencia</strong>.
+            Je suis passionné par la <strong>finance d’entreprise</strong>, les environnements internationaux
+            et l’analyse stratégique.
+            Mes passions personnelles incluent le <strong>tennis</strong>, la <strong>Formule 1</strong> et les <strong>voyages</strong>.
+        </p>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+        <h2 class="section-title">Expériences</h2>
+
+        <div class="card">
+            <h3>Business Analyst – Dubaï</h3>
+            <p><strong>SELP Middle East</strong> – Stage • 2 mois</p>
+            <p>Analyse de marché, veille concurrentielle, suivi commercial et participation à un meeting officiel avec l’Ambassade de France.</p>
+        </div>
+
+        <div class="card">
+            <h3>Audit – KPMG (stage 2A prévu)</h3>
+            <p><strong>KPMG France</strong></p>
+            <p>Première immersion en audit financier, développement de compétences analytiques et compréhension des mécanismes comptables avancés.</p>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <h2 class="section-title">Projets</h2>
+
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Étude de marché Middle East</h3>
+                <p>Analyse stratégique et recommandations pour le développement d’activités régionales.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Dashboard Excel professionnel</h3>
+                <p>Construction d’indicateurs clés, automatisations et visualisations dynamiques.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Portfolio web personnel</h3>
+                <p>Développement de ce site vitrine en HTML et CSS.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <h2 class="section-title">Compétences</h2>
+
+        <ul class="skills-list">
+            <li>Finance d’entreprise</li>
+            <li>Analyse de données</li>
+            <li>Excel & PowerPoint</li>
+            <li>Audit (bases)</li>
+            <li>Business international</li>
+            <li>Anglais courant</li>
+        </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact</h2>
+        <p>Tu peux me joindre ici :</p>
+        <a href="mailto:sacha.flipo@email.com" class="btn">Envoyer un email</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 – Sacha FLIPO. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
